@@ -184,4 +184,4 @@ df = df[
     ]
 ]
 
-df
+print(df.to_string(index=False))

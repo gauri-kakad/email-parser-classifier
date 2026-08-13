@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REST API Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>JSONPlaceholder REST API Explorer</h2>
+
+<label>HTTP Method</label>
+<select id="method">
+    <option>GET</option>
+    <option>POST</option>
+    <option>PUT</option>
+    <option>PATCH</option>
+    <option>DELETE</option>
+</select>
+
+<br><br>
+
+<label>Post ID</label>
+<input type="number" id="postId" value="1">
+
+<br><br>
+
+<label>Title</label>
+<input type="text" id="title">
+
+<br><br>
+
+<label>Body</label>
+<textarea id="body"></textarea>
+
+<br><br>
+
+<button onclick="sendRequest()">
+    Send Request
+</button>
+
+<h3>Response</h3>
+
+<pre id="output"></pre>
+
+<script src="script.js"></script>
+
+</body>
+</html>
